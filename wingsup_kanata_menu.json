@@ -1,0 +1,455 @@
+{
+  "restaurant": {
+    "name": "WingsUp!",
+    "location_label": "Kanata Ave (Kanata, ON)",
+    "address": "5104 Kanata Ave. #9, Kanata, ON (as listed on SkipTheDishes)",
+    "source": {
+      "provider": "SkipTheDishes",
+      "url": "https://www.skipthedishes.com/wingsup-kanata-ave"
+    },
+    "currency": "CAD",
+    "generated_at": "2026-01-28T02:34:42"
+  },
+  "categories": [
+    {
+      "name": "Combo Meals With Drink",
+      "items": [
+        {
+          "name": "Wing Meal Combo - With A Drink",
+          "description": "Our fresh, never frozen, hand breaded chicken wings. Served with potato wedges, veggies & ranch or blue cheese dip, and a refreshing drink. Made fresh to order.",
+          "price_cad": 22.99
+        },
+        {
+          "name": "Bites Meal Combo - With A Drink",
+          "description": "Fresh, hand breaded boneless chicken bites or golden, battered cauliflower bites, served with potato wedges, veggies & ranch or blue cheese dip, and a refreshing drink. Made fresh to order.",
+          "price_cad": 22.99
+        },
+        {
+          "name": "Sandwich Combo - With A Drink",
+          "description": "Fresh, never frozen chicken breast, made to order & tossed with your choice of sauce or seasoning. Served with potato wedges & your choice of a refreshing drink. Made fresh to order.",
+          "price_cad": 20.99
+        },
+        {
+          "name": "Chicken Fingers Combo - With A Drink",
+          "description": "Our hand cut & breaded, double battered chicken fingers made from fresh, never frozen chicken breast. Served with potato wedges, your choice of sauce for dipping, and a refreshing drink. Made fresh to order.",
+          "price_cad": 18.99
+        }
+      ]
+    },
+    {
+      "name": "Family Meals",
+      "items": [
+        {
+          "name": "Family Meal - 1.5 lbs",
+          "description": "1.5 lbs of hand breaded chicken wings. Served with veggies & ranch or blue cheese dip, large wedges, and 2 refreshing drinks. Fresh, never frozen. Made to order.",
+          "price_cad": 58.99
+        },
+        {
+          "name": "Family Meal - Boneless Bites (XL)",
+          "description": "Hand breaded boneless chicken bites or golden, battered cauliflower bites. Served with veggies & ranch or blue cheese dip, large wedges, and 2 refreshing drinks. Fresh, never frozen. Made to order.",
+          "price_cad": 58.99
+        },
+        {
+          "name": "Family Meal - 2 lbs",
+          "description": "2 lbs of hand breaded chicken wings. Served with veggies & 2 ranch or blue cheese dips, large wedges, regular appetizer, and 2 refreshing drinks. Fresh, never frozen. Made to order.",
+          "price_cad": 79.99
+        },
+        {
+          "name": "Family Meal - Boneless Bites (Double)",
+          "description": "Hand breaded boneless chicken bites or golden, battered cauliflower bites. Served with veggies & 2 ranch or blue cheese dips, large wedges, regular appetizer, and 2 refreshing drinks. Fresh, never frozen. Made to order.",
+          "price_cad": 79.99
+        },
+        {
+          "name": "Family Meal - 3 lbs",
+          "description": "3 lbs of hand breaded chicken wings. Served with veggies & 2 ranch or blue cheese dips, large wedges, garlic bread, and regular appetizer. Fresh, never frozen. Made to order.",
+          "price_cad": 99.99
+        },
+        {
+          "name": "Family Meal - Boneless Bites (Triple)",
+          "description": "Hand breaded boneless chicken bites or golden, battered cauliflower bites. Served with veggies & 2 ranch or blue cheese dips, large wedges, garlic bread, and regular appetizer. Fresh, never frozen. Made to order.",
+          "price_cad": 99.99
+        },
+        {
+          "name": "Family Meal - 4 lbs",
+          "description": "4 lbs of hand breaded chicken wings. Served with veggies & 4 ranch or blue cheese dips, family wedges, garlic bread, and regular appetizer. Fresh, never frozen. Made to order.",
+          "price_cad": 119.99
+        },
+        {
+          "name": "Family Meal - Boneless Bites (Quad)",
+          "description": "Hand breaded boneless chicken bites or golden, battered cauliflower bites. Served with veggies & 4 ranch or blue cheese dips, family wedges, garlic bread, and regular appetizer. Fresh, never frozen. Made to order.",
+          "price_cad": 119.99
+        },
+        {
+          "name": "Family Meal - 5 lbs",
+          "description": "5 lbs of hand breaded chicken wings. Served with veggies & 4 ranch or blue cheese dips, family wedges, garlic bread, and regular appetizer. Fresh, never frozen. Made to order.",
+          "price_cad": 139.99
+        },
+        {
+          "name": "Family Meal - Boneless Bites (Fiver)",
+          "description": "Hand breaded boneless chicken bites or golden, battered cauliflower bites. Served with veggies & 4 ranch or blue cheese dips, family wedges, garlic bread, and regular appetizer. Fresh, never frozen. Made to order.",
+          "price_cad": 139.99
+        },
+        {
+          "name": "Family Meal - 6 lbs",
+          "description": "6 lbs of hand breaded chicken wings. Served with veggies & 4 ranch or blue cheese dips, family wedges, garlic bread, and regular appetizer. Fresh, never frozen. Made to order.",
+          "price_cad": 159.99
+        },
+        {
+          "name": "Family Meal - Boneless Bites (The Six)",
+          "description": "Hand breaded boneless chicken bites or golden, battered cauliflower bites. Served with veggies & 4 ranch or blue cheese dips, family wedges, garlic bread, and regular appetizer. Fresh, never frozen. Made to order.",
+          "price_cad": 159.99
+        }
+      ]
+    },
+    {
+      "name": "Appetizers",
+      "items": [
+        {
+          "name": "Cheesy Perogies",
+          "description": "Mild farmer’s cheese in a soft potato filling. Served with sour cream for dipping. Add cheese for extra flavour. 520-800 Cals",
+          "price_cad": 10.99
+        },
+        {
+          "name": "Breaded Pickles",
+          "description": "Tangy, juicy pickle spears cooked crisp and sprinkled with dill. Served with ranch for dipping. 530-780 Cals",
+          "price_cad": 11.99
+        },
+        {
+          "name": "Mozza Sticks",
+          "description": "Smooth mozzarella cheese, beer battered and cooked crisp. Served with tangy marinara sauce for dipping. 500-780 Cals",
+          "price_cad": 12.99
+        },
+        {
+          "name": "Mac & Cheese Wedges",
+          "description": "Your favourite out of the box comfort food packed in a crisp potato pocket. Served with ketchup for dipping. Absolutely delicious. 660-960 Cals",
+          "price_cad": 12.99
+        },
+        {
+          "name": "Jalapeno Poppers",
+          "description": "Spicy jalapeno peppers and cream cheese. Breaded and fried to perfection. Served with marinara sauce for dipping. 480-680 Cals",
+          "price_cad": 12.99
+        },
+        {
+          "name": "Multi-Tizer",
+          "description": "Get a taste of every app and also 4 dip n’ crisps. Sour cream, ranch, ketchup and marinara for dipping. 530 Cals",
+          "price_cad": 29.99
+        },
+        {
+          "name": "Garlic Bread",
+          "description": "4 slices of vienna bread spread with our savoury garlic butter, soft on the inside and crispy on the outside. Hard to resist!",
+          "price_cad": 9.99
+        }
+      ]
+    },
+    {
+      "name": "Wedges & Rings",
+      "items": [
+        {
+          "name": "Potato Wedges",
+          "description": "Golden, crispy potato wedges lightly salted. Try with gravy, or with Cajun or Lemon Pepper seasoning!",
+          "price_cad": 7.99
+        },
+        {
+          "name": "Cajunized Potato Wedges",
+          "description": "Golden, crispy potato wedges sprinkled with our savoury Cajun seasoning. A true fan favourite! Available in 3 sizes.",
+          "price_cad": 9.99
+        },
+        {
+          "name": "Lemonized Potato Wedges",
+          "description": "Golden, crispy potato wedges sprinkled with our tangy Lemon Pepper seasoning. Available in 3 sizes.",
+          "price_cad": 9.99
+        },
+        {
+          "name": "Onion Rings",
+          "description": "Our famous Golden Crispy Onion Rings. Try them with Gravy, Cajun or Lemon Pepper seasoning! You just can't eat them slowly.",
+          "price_cad": 8.99
+        },
+        {
+          "name": "Cajunized Onion Rings",
+          "description": "Golden Crispy Onion Rings sprinkled with flavourful Cajun seasoning. Try with gravy!",
+          "price_cad": 9.99
+        },
+        {
+          "name": "Lemonized Onion Rings",
+          "description": "Golden Crispy Onion Rings sprinkled with flavourful Lemon Pepper seasoning. Try with gravy!",
+          "price_cad": 9.99
+        },
+        {
+          "name": "Dip n Crisps",
+          "description": "A fan favourite! House made potato chips served with our signature dip. A Wing Up! staple.",
+          "price_cad": 12.99
+        },
+        {
+          "name": "Gravy",
+          "description": "Homestyle gravy.",
+          "price_cad": 4.99
+        }
+      ]
+    },
+    {
+      "name": "Wings",
+      "items": [
+        {
+          "name": "Regular Wing Meal",
+          "description": "Fresh, never frozen, hand breaded chicken wings. Served with potato wedges, veggies & a ranch or blue cheese dip. Made fresh to order.",
+          "price_cad": 19.99
+        },
+        {
+          "name": "Medium Wing Meal",
+          "description": "Fresh, never frozen, hand breaded chicken wings. Served with potato wedges, veggies & a ranch or blue cheese dip. Made fresh to order.",
+          "price_cad": 24.99
+        },
+        {
+          "name": "Large Wing Meal",
+          "description": "Fresh, never frozen, hand breaded chicken wings. Served with potato wedges, veggies & a ranch or blue cheese dip. Made fresh to order.",
+          "price_cad": 26.99
+        },
+        {
+          "name": "Wings - 0.5 lb",
+          "description": "Fresh, never frozen, hand breaded chicken wings. Served with veggies & ranch or blue cheese dip. Made fresh to order.",
+          "price_cad": 19.99
+        },
+        {
+          "name": "Wings - 1 lb",
+          "description": "Fresh, never frozen, hand breaded chicken wings. Served with veggies & ranch or blue cheese dip. Made fresh to order.",
+          "price_cad": 31.99
+        },
+        {
+          "name": "Wings - 1.5 lb",
+          "description": "Fresh, never frozen, hand breaded chicken wings. Served with veggies & ranch or blue cheese dip. Made fresh to order.",
+          "price_cad": 39.99
+        },
+        {
+          "name": "Wings - 2 lb",
+          "description": "Fresh, never frozen, hand breaded chicken wings. Served with veggies & ranch or blue cheese dip. Made fresh to order.",
+          "price_cad": 49.99
+        },
+        {
+          "name": "Wings - 3 lb",
+          "description": "Fresh, never frozen, hand breaded chicken wings. Served with veggies & ranch or blue cheese dip. Made fresh to order.",
+          "price_cad": 74.99
+        },
+        {
+          "name": "Wings - 4 lb",
+          "description": "Fresh, never frozen, hand breaded chicken wings. Served with veggies & ranch or blue cheese dip. Made fresh to order.",
+          "price_cad": 87.99
+        },
+        {
+          "name": "Wings - 5 lb",
+          "description": "Fresh, never frozen, hand breaded chicken wings. Served with veggies & ranch or blue cheese dip. Made fresh to order.",
+          "price_cad": 111.99
+        },
+        {
+          "name": "Wings - 6 lb",
+          "description": "Fresh, never frozen, hand breaded chicken wings. Served with veggies & ranch or blue cheese dip. Made fresh to order.",
+          "price_cad": 124.99
+        }
+      ]
+    },
+    {
+      "name": "Bites",
+      "items": [
+        {
+          "name": "Regular Bites Meal",
+          "description": "Fresh, never frozen, hand breaded boneless chicken bites or golden, battered cauliflower bites served with potato wedges, veggies & a ranch or blue cheese dip. Made fresh to order.",
+          "price_cad": 19.99
+        },
+        {
+          "name": "Medium Bites Meal",
+          "description": "Fresh, never frozen, hand breaded boneless chicken bites or golden, battered cauliflower bites served with potato wedges, veggies & a ranch or blue cheese dip. Made fresh to order.",
+          "price_cad": 24.99
+        },
+        {
+          "name": "Large Bites Meal",
+          "description": "Fresh, hand breaded boneless chicken bites or golden, battered cauliflower bites served with potato wedges, veggies & a dip. Made fresh to order.",
+          "price_cad": 26.99
+        },
+        {
+          "name": "Boneless Bites - XL",
+          "description": "Fresh, never frozen, hand breaded boneless chicken bites or golden, battered cauliflower bites. Served with veggies & ranch or blue cheese dip. Made fresh to order.",
+          "price_cad": 38.99
+        },
+        {
+          "name": "Boneless Bites - Double",
+          "description": "Fresh, never frozen, hand breaded boneless chicken bites or golden, battered cauliflower bites. Served with veggies & 2 ranch or blue cheese dip. Made fresh to order.",
+          "price_cad": 49.99
+        },
+        {
+          "name": "Boneless Bites - Triple",
+          "description": "Fresh, never frozen, hand breaded boneless chicken bites or golden, battered cauliflower bites. Served with veggies & 2 ranch or blue cheese dip. Made fresh to order.",
+          "price_cad": 74.99
+        },
+        {
+          "name": "Boneless Bites - Quad",
+          "description": "Fresh, never frozen, hand breaded boneless chicken bites or golden, battered cauliflower bites. Served with veggies & 2 ranch or blue cheese dip. Made fresh to order.",
+          "price_cad": 87.99
+        },
+        {
+          "name": "Boneless Bites - Fiver",
+          "description": "Fresh, never frozen, hand breaded boneless chicken bites or golden, battered cauliflower bites. Served with veggies & 2 ranch or blue cheese dip. Made fresh to order.",
+          "price_cad": 111.99
+        },
+        {
+          "name": "Boneless Bites - The Six",
+          "description": "Fresh, never frozen, hand breaded boneless chicken bites or golden, battered cauliflower bites. Served with veggies & 2 ranch or blue cheese dip. Made fresh to order.",
+          "price_cad": 124.99
+        }
+      ]
+    },
+    {
+      "name": "Sandwiches",
+      "items": [
+        {
+          "name": "WingsUp! Classic",
+          "description": "Fresh, never frozen chicken breast, made to order & tossed with your choice of sauce or seasoning on a kaiser bun. Simple & Classic.",
+          "price_cad": 16.99
+        },
+        {
+          "name": "Memphis",
+          "description": "Fresh, never frozen chicken breast, made to order & tossed with your choice of sauce or seasoning, topped with coleslaw on a kaiser bun. A classic, elevated!",
+          "price_cad": 17.99
+        },
+        {
+          "name": "Smiley Sandwich",
+          "description": "Fresh, never frozen chicken breast, made to order & tossed with your choice of sauce or seasoning on cheesy garlic bread. Time to Smile.",
+          "price_cad": 18.99
+        }
+      ]
+    },
+    {
+      "name": "Chicken Fingers",
+      "items": [
+        {
+          "name": "Regular Chicken Fingers & Wedges (3 Pcs)",
+          "description": "3 pieces of hand cut & breaded, double battered chicken fingers made from fresh, never frozen chicken breast. Served with potato wedges and your choice of sauce for dipping. Made fresh to order.",
+          "price_cad": 15.99
+        },
+        {
+          "name": "Medium Chicken Fingers & Wedges (5 pcs)",
+          "description": "5 pieces of hand cut & breaded, double battered chicken fingers made from fresh, never frozen chicken breast. Served with potato wedges and your choice of sauce for dipping. Made fresh to order.",
+          "price_cad": 21.99
+        },
+        {
+          "name": "Large Chicken Fingers & Wedges (7 pcs)",
+          "description": "7 pieces of hand cut & breaded, double battered chicken fingers made from fresh, never frozen chicken breast. Served with potato wedges and your choice of sauce for dipping. Made fresh to order.",
+          "price_cad": 26.99
+        }
+      ]
+    },
+    {
+      "name": "Sides",
+      "items": [
+        {
+          "name": "Coleslaw",
+          "description": "Freshly hand cut green cabbage and carrot, tossed with creamy coleslaw dressing.",
+          "price_cad": 5.99
+        },
+        {
+          "name": "Veggies 'n' Dip",
+          "description": "Cool and crisp carrots and celery. Served with 2 blue cheese or ranch dips.",
+          "price_cad": 9.99
+        },
+        {
+          "name": "Extra Dips",
+          "description": "Blue Cheese, Ranch, or something else? We've got you covered.",
+          "price_cad": 2.99
+        },
+        {
+          "name": "Extra Sauce",
+          "description": "Need extra sauce to dip or drizzle? We've got you covered.",
+          "price_cad": 2.99
+        },
+        {
+          "name": "Sweat'N Bullets Bottle",
+          "description": "12 oz bottle of our deliciously hot Sweat'N Bullets sauce.",
+          "price_cad": 9.99
+        },
+        {
+          "name": "Jamaican Hot Bottle",
+          "description": "12 oz bottle of our oh-so-spicy Jamaican Hot sauce. 0-7 Cals",
+          "price_cad": 9.99
+        }
+      ]
+    },
+    {
+      "name": "Desserts",
+      "items": [
+        {
+          "name": "Mini Donuts Regular (6 Donuts)",
+          "description": "Warm and soft mini donuts with cinnamon sugar coating!",
+          "price_cad": 7.99
+        },
+        {
+          "name": "Mini Donuts Large (12 Donuts)",
+          "description": "Warm and soft mini donuts with cinnamon sugar coating!",
+          "price_cad": 12.99
+        }
+      ]
+    },
+    {
+      "name": "Drinks",
+      "items": [
+        {
+          "name": "[NEW] Celsius Arctic Vibe",
+          "description": "CELSIUS Arctic Vibe - Packs an icy chill of refreshing Frozen Berry flavour that will keep you cool and energized all summer long! 355 mL | 10 Cals | 140 mg of Caffeine",
+          "price_cad": 5.99
+        },
+        {
+          "name": "[NEW] Celsius Peach Vibe",
+          "description": "CELSIUS Peach Vibe - Deliciously sweet and 100% refreshing. 355 mL | 10 Cals | 140 mg of Caffeine",
+          "price_cad": 5.99
+        },
+        {
+          "name": "Pepsi",
+          "description": "Great taste, crisp and refreshing. 591 mL | 260 Cals",
+          "price_cad": 4.99
+        },
+        {
+          "name": "Pepsi Wild Cherry",
+          "description": "Thrilling burst of unique cherry flavour and a sweet, crisp taste. 591 mL | 250 Calories",
+          "price_cad": 4.99
+        },
+        {
+          "name": "Diet Pepsi",
+          "description": "Great taste, crisp and refreshing. 591 mL | 0 Cals",
+          "price_cad": 4.99
+        },
+        {
+          "name": "Pepsi Zero",
+          "description": "Pepsi Zero Sugar soft drink provides the bold taste of Pepsi cola with zero sugar and zero calories. 591 mL 0 Cals",
+          "price_cad": 4.99
+        },
+        {
+          "name": "7UP",
+          "description": "A refreshing lemon-lime flavoured soft drink. Caffeine-free. 591 mL | 240 Cals",
+          "price_cad": 4.99
+        },
+        {
+          "name": "Brisk Iced Tea",
+          "description": "Brisk Iced Tea is famous for its bold lemon flavoured taste. 591 mL | 180 Cals",
+          "price_cad": 4.99
+        },
+        {
+          "name": "Crush Cream Soda",
+          "description": "A sweet, delicious, creamy soda. 591 mL | 300 Cals",
+          "price_cad": 4.99
+        },
+        {
+          "name": "Crush Orange",
+          "description": "A sweet, delicious, fizzy orange soda. 591 mL | 310 Cals",
+          "price_cad": 4.99
+        },
+        {
+          "name": "Mug Root Beer",
+          "description": "A rich, smooth root beer. Caffeine-free. 591 mL | 280 Cals",
+          "price_cad": 4.99
+        },
+        {
+          "name": "Aquafina Water",
+          "description": "591 ml bottle of water.",
+          "price_cad": 3.99
+        }
+      ]
+    }
+  ]
+}
